@@ -1,8 +1,8 @@
-# 0609x
+# 席九九 · 0609X
 
 关注 AI 应用开发与生物信息学分析。这里是方便快速了解我工作的项目入口。  
 
-个人邮箱：qinggang_xi@163.com 有问题欢迎与我联系  
+公开联系：[hello@0609x.com](mailto:hello@0609x.com) · [个人网站](https://0609x.com/)
 
 ## 代表项目
 
@@ -15,6 +15,3 @@
 | [CET46 Resources](https://github.com/0609x/CET46-Resources) | 英语四六级历年真题、答案解析与听力资料整理。 |
 | [Auto Limma](https://github.com/0609x/Auto_Limma) | 基于 R / limma 的差异表达分析自动化流程。 |
 | [TCGA ACC Survival Analysis](https://github.com/0609x/TCGA-ACC-Survival-Analysis) | TCGA 肾上腺皮质癌临床数据清洗与生存分析流程。 |
-
-
-
